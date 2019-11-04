@@ -3,9 +3,7 @@
 luogo in cui ci sono tutte le cartelle
 
 ### ls
-mostra la lista della cartella
-
-`ls [opzioni] [file]`
+mostra la lista della cartella `ls [opzioni] [file]`
 
 ### cd
 cambiare la cartella di lavoro
