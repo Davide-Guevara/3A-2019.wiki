@@ -5,7 +5,7 @@ luogo in cui ci sono tutte le cartelle
 ### ls
 mostra la lista della cartella
 
-'ls [OPZIONI] [FILE]'
+`ls [OPZIONI] [FILE]`
 
 ### cd
 cambiare la cartella di lavoro
