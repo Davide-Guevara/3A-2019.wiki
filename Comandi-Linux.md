@@ -1,53 +1,51 @@
-home
+### home
 
 luogo in cui ci sono tutte le cartelle
-ls
 
+### ls
 mostra la lista della cartella
-cd
 
+### cd
 cambiare la cartella di lavoro
-echo
 
+### echo
 stampare
-pwd
 
+### pwd
 percorso che abbiamo fatto
-cat=less
 
+### cat=less
 leggere l'interno del file
-rm
 
+### rm
 rimuovere
-mkdir(+nome cartella)
 
+### mkdir(+nome cartella)
 crea una sotto cartella
-cd ..
 
+### cd ..
 si torna alla cartella "madre"
->/
 
+### >/
 vuol dire partenza dalla root.
-$
 
-vuol dire che non sei amministrazione (ma permette comque l'interazione con la macchia,limitata.
-
+### $
+vuol dire che non sei amministrazione (ma permette comunque l'interazione con la macchina,limitata.
 simbolo che indica che l'utente è diventato un admin.
-TAB
 
+### TAB
 autocompletamento
-chmod
 
+### chmod
 ti fa cambiare i permessi
-man
 
+### man
 serve a far visulaizzare il funzionamento del comando
-ls -a
 
+### ls-a
 mostra anche i file nascosti
-ls-l
 
+### ls-l
 lista completa
--R
-
+### -R
 applioca l'output in modalità ricorsiva
