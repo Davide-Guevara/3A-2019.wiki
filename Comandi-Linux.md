@@ -48,4 +48,4 @@ mostra anche i file nascosti
 ### ls-l
 lista completa
 ### -R
-applioca l'output in modalità ricorsiva
+applica l'output in modalità ricorsiva
