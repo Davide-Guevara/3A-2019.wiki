@@ -53,3 +53,5 @@ lista completa
 applica l'output in modalità ricorsiva
 ### var
 variabile
+### p
+Crea uno spazio 
