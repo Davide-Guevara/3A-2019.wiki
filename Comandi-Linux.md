@@ -51,3 +51,5 @@ mostra anche i file nascosti
 lista completa
 ### `-R`
 applica l'output in modalità ricorsiva
+### var
+variabile
